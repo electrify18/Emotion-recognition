@@ -1,0 +1,10 @@
+# Create a new requirements file with updated versions
+
+opencv-python
+keras
+pandas
+numpy
+imutils
+scikit-learn
+tensorflow
+pillow
